@@ -40,7 +40,7 @@ See the sidebar for more pages and posts.
 ## Loadtest
 * [Development Setup](https://github.com/QuarkChain/goquarkchain#development-setup)
 * [Run Clusters](https://github.com/QuarkChain/goquarkchain/#running-clusters)
-* [Instructions for loadtest](https://github.com/QuarkChain/goquarkchain/tree/master/tests/loadtest#loadtest-instruction)
+* [Instructions for Loadtest](https://github.com/QuarkChain/goquarkchain/tree/master/tests/loadtest#loadtest-instruction)
 
 ## Further Reading
 1. Bitcoin Whitepaper: http://bitcoin.org/bitcoin.pdf
