@@ -31,7 +31,7 @@ See the sidebar for more pages and posts.
 * [Multi Native Token in QuarkChain](https://github.com/QuarkChain/pyquarkchain/wiki/Multi-Native-Token-in-QuarkChain)
 
 ## QuarkChain Mining
-* [Introduction of Mining Algorithms]()
+* [Introduction of Mining Algorithms](https://github.com/QuarkChain/pyquarkchain/wiki/Introduction-of-Mining-Algorithms)
 * [Development Setup](https://github.com/QuarkChain/goquarkchain#development-setup)
 * [Private Network Setting, Port Forwarding](https://github.com/QuarkChain/pyquarkchain/wiki/Private-Network-Setting%2C-Port-Forwarding)
 * [Start Clusters on the QuarkChain](https://github.com/QuarkChain/goquarkchain/#running-clusters)
