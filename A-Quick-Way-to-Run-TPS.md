@@ -14,8 +14,7 @@ First of all, you need to get a bunch of machines prepared to run clusters. It i
 
 - Ubuntu 18.04,
 - SSH server installed and running,
-- root account is enabled,
-- Docker version >= 18.09.7, and
+- root account is enabled, and
 - 38291, 38391, 38491, [48000, 48000 + host number] ports opened.
 
 Better to have, they are all in the same subnet.
@@ -28,8 +27,9 @@ In one of your hosts, or your laptop of any OS with Docker installed, run the fo
 sudo docker pull quarkchaindocker/goquarkchain:<version tag>
 sudo docker run -itd --name deployer quarkchaindocker/goquarkchain:<version tag>
 ```
-## Configure Clusters
+NOTE it would be faster to run `deployer` container in one of the hosts, but requires latest version Docker installed first.
 
+## Configure Clusters
 With the file deployConfig.json, you can configure multiple clusters connected to each other.
 Here is a simple example in which 3 clusters are deployed on 3 hosts:
 ```json
@@ -87,13 +87,18 @@ sudo docker cp deployConfig.json deployer:/go/src/github.com/QuarkChain/goquarkc
 For detailed explanation of the configurations and more advanced example please refer to [here](https://github.com/QuarkChain/goquarkchain/blob/master/tests/loadtest/deployer/README.md#configure-clusters).
 
 ## Deploy and Run Clusters
+Get into Docker container `deployer`
+```bash
+sudo docker exec -it deployer /bin/bash
+```
+The following command will deploy Docker containers named `bjqkc` with cluster executables to remote hosts, and start the services of each cluster one by one:
 
-The following command will deploy Docker containers named bjqkc with cluster executables to remote hosts, and start the services of each cluster one by one:
 ```bash
 # inside Docker container 'deployer'
+cd /go/src/github.com/QuarkChain/goquarkchain/tests/loadtest/deployer
 go run deploy_cluster.go
 ```
-If everything goes correctly, you will see from deployer console log that each cluster started successfully and peers connected to each other.
+If everything goes correctly, you will see from `deployer` console log that each cluster started successfully and peers connected to each other.
 
 ## Start Mining
 
