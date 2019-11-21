@@ -4,6 +4,8 @@ This is a tutorial to help you run GoQuarkChain clusters and get your own TPS re
 
 Here is a [demo video](https://www.youtube.com/watch?v=0_aME3vUILQ) for the same purpose.
 
+[![Demo](https://img.youtube.com/vi/0_aME3vUILQ/0.jpg)](https://www.youtube.com/watch?v=0_aME3vUILQ)
+
 For more detailed information please refer to [this doc](https://github.com/QuarkChain/goquarkchain/blob/master/tests/loadtest/deployer/README.md#use-deploy-tool-to-start-goquarkchain-clusters).
 
 ##System Requirements
