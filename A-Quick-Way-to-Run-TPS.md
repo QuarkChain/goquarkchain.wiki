@@ -26,24 +26,11 @@ In one of your hosts, or your laptop of any OS with Docker installed, run the fo
 ```bash
 # specify a version tag if needed; use 'latest' for latest code
 sudo docker pull quarkchaindocker/goquarkchain:<version tag>
-sudo docker run -it --name deployer quarkchaindocker/goquarkchain:<version tag> /bin/bash
+sudo docker run -itd --name deployer quarkchaindocker/goquarkchain:<version tag>
 ```
-
-Then you will be inside a Docker container named `deployer`.
-
 ## Configure Clusters
 
 With the file deployConfig.json, you can configure multiple clusters connected to each other.
-```bash
-# inside Docker container 'deployer'
-cd $GOPATH/src/github.com/QuarkChain/goquarkchain/tests/loadtest/deployer
-vi deployConfig.json
-```
-Or，you can update the file outside, and copy it into Docker:
-```bash
-# outside Docker container 'deployer'
-sudo docker cp deployConfig.json deployer:/go/src/github.com/QuarkChain/goquarkchain/tests/loadtest/deployer
-```
 Here is a simple example in which 3 clusters are deployed on 3 hosts:
 ```json
 {
@@ -86,8 +73,12 @@ Here is a simple example in which 3 clusters are deployed on 3 hosts:
   }
 }
 ```
+You can update the file outside, and copy it into Docker:
+```bash
+# outside Docker container 'deployer'
+sudo docker cp deployConfig.json deployer:/go/src/github.com/QuarkChain/goquarkchain/tests/loadtest/deployer
+```
 **NOTE** TPS competition requires that:
-
 - The number of clusters: >= 3
 - TargetRootBlockTime: 20s ~ 60s
 - TargetMinorBlockTime : 4s ~ 10s
@@ -95,7 +86,7 @@ Here is a simple example in which 3 clusters are deployed on 3 hosts:
 
 For detailed explanation of the configurations and more advanced example please refer to [here](https://github.com/QuarkChain/goquarkchain/blob/master/tests/loadtest/deployer/README.md#configure-clusters).
 
-##Deploy and Run Clusters
+## Deploy and Run Clusters
 
 The following command will deploy Docker containers named bjqkc with cluster executables to remote hosts, and start the services of each cluster one by one:
 ```bash
