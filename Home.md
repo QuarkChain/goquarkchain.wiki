@@ -41,7 +41,7 @@ See the sidebar for more pages and posts.
 * [Development Setup](https://github.com/QuarkChain/goquarkchain#development-setup)
 * [Run Clusters](https://github.com/QuarkChain/goquarkchain/#running-clusters)
 * [Instructions for Loadtest](https://github.com/QuarkChain/goquarkchain/tree/master/tests/loadtest#loadtest-instruction)
-
+* [[A Quick Way to Run TPS]]
 ## Further Reading
 1. Bitcoin Whitepaper: http://bitcoin.org/bitcoin.pdf
 2. Ethereum Wiki: https://github.com/ethereum/wiki/wiki/White-Paper
