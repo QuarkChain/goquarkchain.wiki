@@ -8,7 +8,7 @@ Here is a [demo video](https://www.youtube.com/watch?v=0_aME3vUILQ) for the same
 
 For more detailed information please refer to [this doc](https://github.com/QuarkChain/goquarkchain/blob/master/tests/loadtest/deployer/README.md#use-deploy-tool-to-start-goquarkchain-clusters).
 
-##System Requirements
+## System Requirements
 
 First of all, you need to get a bunch of machines prepared to run clusters. It is required that they have:
 
@@ -20,7 +20,7 @@ First of all, you need to get a bunch of machines prepared to run clusters. It i
 
 Better to have, they are all in the same subnet.
 
-##Run Docker Image
+## Run Docker Image
 
 In one of your hosts, or your laptop of any OS with Docker installed, run the following commands to pull the Docker image and start a container:
 ```bash
@@ -31,7 +31,7 @@ sudo docker run -it --name deployer quarkchaindocker/goquarkchain:<version tag> 
 
 Then you will be inside a Docker container named `deployer`.
 
-##Configure Clusters
+## Configure Clusters
 
 With the file deployConfig.json, you can configure multiple clusters connected to each other.
 ```bash
@@ -104,7 +104,7 @@ go run deploy_cluster.go
 ```
 If everything goes correctly, you will see from deployer console log that each cluster started successfully and peers connected to each other.
 
-##Start Mining
+## Start Mining
 
 NOTE the following steps will be executed inside one of the deployed Docker containers (all named `bjqkc`). 
 Log in to one of the hosts running **master** service of a cluster, and execute the following command to enter Docker container:
@@ -122,7 +122,7 @@ curl -X POST -H 'content-type: application/json' --data '{"jsonrpc":"2.0","metho
 # inside Docker container 'bjqkc'
 curl -X POST -H 'content-type: application/json' --data '{"jsonrpc": "2.0","method": "createTransactions","params": [{ "numTxPerShard": 10000,"xShardPercent": 0}],"id": 1}' http://127.0.0.1:38491
 ```
-##Monitoring
+## Monitoring
 
 Now you can observe the status of your clusters including TPS:
 ```bash
