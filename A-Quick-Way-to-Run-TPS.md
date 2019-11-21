@@ -117,7 +117,7 @@ Start mining:
 # inside Docker container 'bjqkc'
 curl -X POST -H 'content-type: application/json' --data '{"jsonrpc":"2.0","method":"setMining","params":[true],"id":0}' http://127.0.0.1:38491
 ```
-##Generate Transactions
+## Generate Transactions
 ```bash
 # inside Docker container 'bjqkc'
 curl -X POST -H 'content-type: application/json' --data '{"jsonrpc": "2.0","method": "createTransactions","params": [{ "numTxPerShard": 10000,"xShardPercent": 0}],"id": 1}' http://127.0.0.1:38491
