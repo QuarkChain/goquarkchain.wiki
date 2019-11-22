@@ -123,6 +123,7 @@ curl -X POST -H 'content-type: application/json' --data '{"jsonrpc": "2.0","meth
 Now you can observe the status of your clusters including TPS:
 ```bash
 # inside Docker container 'bjqkc'
-curl -X POST -H 'content-type: application/json' --data '{"jsonrpc": "2.0","method": "createTransactions","params": [{ "numTxPerShard": 10000,"xShardPercent": 0}],"id": 1}' http://127.0.0.1:38491
+cd /go/src/github.com/QuarkChain/goquarkchain/cmd/stats
+go run stats.go
 ```
 Enjoy!
