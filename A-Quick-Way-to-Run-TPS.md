@@ -96,6 +96,9 @@ The following command will deploy Docker containers named `bjqkc` with cluster e
 ```bash
 # inside Docker container 'deployer'
 cd /go/src/github.com/QuarkChain/goquarkchain/tests/loadtest/deployer
+# (optionally) if Docker is not installed in the hosts
+go run deploy_cluster.go --init_env
+# deploy
 go run deploy_cluster.go
 ```
 If everything goes correctly, you will see from `deployer` console log that each cluster started successfully and peers connected to each other.
