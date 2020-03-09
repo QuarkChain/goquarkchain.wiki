@@ -147,7 +147,7 @@ In case of a chain reorganization previous sent logs that are on the old chain w
 
 #### Subscribe parameters
 
-["newHeads", _fullShardId_, _filter_]
+["logs", _fullShardId_, _filter_]
 
 **filter** is an object with the following (optional) fields:
 
